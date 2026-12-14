@@ -1,0 +1,4 @@
+const finishers = ["Sarah", "Sally", "Jake", "Alex", "Tori"];
+const top3 = finishers.filter((finisher, place) => place < 3);
+console.log(top3);
+
